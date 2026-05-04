@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"/>
+  <title>Quiz</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <div id="tela-inicio">
+    <h1>Quiz Gestão da Informação</h1>
+    <button id="btn-comecar">Começar quiz</button>
+  </div>
+
+  <div id="tela-loading">
+    <p>Carregando perguntas...</p>
+  </div>
+
+  <div id="tela-quiz">
+    <div id="barra-fundo">
+      <div id="barra-progresso"></div>
+    </div>
+    <p id="texto-pergunta"></p>
+    <div id="opcoes"></div>
+    <button id="btn-proxima">Próxima</button>
+  </div>
+
+  <div id="tela-resultado">
+    <h2>Resultado do Quiz</h2>
+    <table id="tabela-resultado">
+      <tr><td>Questões Totais</td><td id="res-total"></td></tr>
+      <tr><td>Tentativas</td><td id="res-tentativas"></td></tr>
+      <tr><td>Corretas</td><td id="res-corretas"></td></tr>
+      <tr><td>Erradas</td><td id="res-erradas"></td></tr>
+      <tr><td>Porcentagem</td><td id="res-pct"></td></tr>
+      <tr><td>Sua pontuação</td><td id="res-pontuacao"></td></tr>
+    </table>
+    <button id="btn-reiniciar">Tente de novo</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

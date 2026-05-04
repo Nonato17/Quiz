@@ -1,0 +1,132 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #1a9e8f;
+  font-family: sans-serif;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+div[id^="tela-"] {
+  display: none;
+  background: white;
+  border-radius: 16px;
+  padding: 2.5rem;
+  width: 100%;
+  max-width: 520px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.15);
+}
+
+div[id^="tela-"].ativa {
+  display: block;
+}
+
+button {
+  display: block;
+  width: 100%;
+  padding: .85rem;
+  margin-top: 1rem;
+  border: none;
+  border-radius: 10px;
+  background: #1a9e8f;
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background .2s, transform .1s;
+}
+
+button:hover {
+  background: #148a7c;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+button:disabled {
+  cursor: default;
+  opacity: 0.6;
+}
+
+#opcoes button {
+  background: #f5f5f5;
+  color: #333;
+  font-weight: 400;
+  text-align: left;
+}
+
+#opcoes button:hover:not(:disabled) {
+  background: #ebebeb;
+}
+
+#btn-proxima {
+  display: none;
+}
+
+h1 {
+  font-size: 1.8rem;
+  color: #222;
+  margin-bottom: .5rem;
+}
+
+h2 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #1a9e8f;
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+p {
+  font-size: 1.1rem;
+  color: #333;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+
+#barra-fundo {
+  background: #f0f0f0;
+  border-radius: 10px;
+  height: 6px;
+  margin-bottom: 1.5rem;
+  overflow: hidden;
+}
+
+#barra-progresso {
+  height: 100%;
+  background: #1a9e8f;
+  border-radius: 10px;
+  width: 0%;
+  transition: width .4s ease;
+}
+
+#tabela-resultado {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+}
+
+#tabela-resultado tr {
+  border: 1px solid #ddd;
+}
+
+#tabela-resultado td {
+  padding: .75rem 1rem;
+  color: #333;
+}
+
+#tabela-resultado td:first-child {
+  font-weight: 500;
+}
+
+#tabela-resultado td:last-child {
+  color: #555;
+}
